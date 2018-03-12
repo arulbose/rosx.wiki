@@ -4,3 +4,8 @@ ROSE supports **mutex_lock** with timeout and **mutex_unlock** operations on mut
 Mutex can be created either statically or dynamically. ROSE does not place any restriction to the number of **static mutex** used but the maximum number of dynamic creation of mutex at any point of time is 32.
 
 ROSE is planned to support recursive acquiring of Mutex lock. In this case to release the mutex the number of calls to mutex_lock should be same as the number of calls to mutex_unlock.
+
+### Priority inheritance enabled with CONFIG_PRIO_INHERITANCE
+
+ROSE supports priority inheritance which is implemented within it mutex services where a low priority thread holding a mutex can temporarily inherit the higher priority of a thread waiting in the mutex queue(for the mutex
+) to be released by the low priority thread. This feature eliminated priority inversion scenarios where a higher priority thread is not ready because a lower priority thread holds the resource that the higher priority thread needs to become ready.
