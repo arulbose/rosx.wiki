@@ -1,6 +1,5 @@
 # ROSE-Real Time Operating System Experiment
 
-## Introduction to ROSE
 ROSE focus is to develop a high-performance and scalable real-time operating system to be used specifically for embedded applications.
 
 ### Features of ROSE
