@@ -65,3 +65,15 @@ cp utils/system_clk_100ms .
 ```
 ## Running the tests
 All application files should be in rose/apps folder. There is a reference application named main.c in rose/apps folder. The apps/rose_defines.h file has the kernel configuration for the application threads. You can write you own application files with a different kernel configuration. Make sure to add the application file names in to makefile scripts/Makefile.x86. The other test reference applications c files are present in rose/testapps.
+
+## ROSE architecture and functional components
+* Initialization
+After system reset port specific code present in arch/ executes and calls __kernel_enter():kernel/main.c. After kernel initialization application_init():apps/ is called which never returns. The application code then create tasks and use the kernel services as required and then invokes the scheduler from then onwards the kernel starts scheduling the tasks based on priority and time-slice(if enabled).
+ 
+* Task execution states:
+In ROSE there are 5 different task state. The tasks will be in one of the following state at any point in time.
+1. Ready state
+2. * Suspended state
+3. * Executing state
+4. * Completed state
+5. * Terminated state
