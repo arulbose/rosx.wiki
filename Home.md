@@ -88,7 +88,7 @@ Task priority starts from 0 to the CONFIG_MAX_TASK number of task defined in the
 
 **Preemptive scheduling**
 
-ROSE support scheduling based on priority. Means always a highest priority thread which is in ready state is guaranteed to run. The lesser priority threads are preempted whenever a higher priority threads are ready. Threads having the same priority will be run in round-robin fashion.
+ROSE support scheduling based on priority. Means always a higher priority thread which is in ready state is guaranteed to run. The lesser priority threads are preempted whenever a higher priority threads are ready. Threads having the same priority will be run in round-robin fashion.
 
 **Time-slice scheduling**
 
