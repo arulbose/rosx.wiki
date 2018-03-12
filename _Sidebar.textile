@@ -1,9 +1,9 @@
-"Introduction to ROSE":https://github.com/arulbose/rose/wiki/1.-Introduction-to-ROSE
-"Getting Started":https://github.com/arulbose/rose/wiki/2.-Getting-Started
-"ROSE Threads":https://github.com/arulbose/rose/wiki/3.-ROSE-threads
-"Mutex":https://github.com/arulbose/rose/wiki/4.-Mutex
-"Counting Semaphore":https://github.com/arulbose/rose/wiki/5.-Counting-Semaphore
-"Message Queues":https://github.com/arulbose/rose/wiki/6.-Message-Queues
-"Wait Queues":https://github.com/arulbose/rose/wiki/6.-Message-Queues
-"Event Groups":https://github.com/arulbose/rose/wiki/8.-Event-Groups
-"TImers":https://github.com/arulbose/rose/wiki/9.-Timers
+"Introduction to ROSE":https://github.com/arulbose/rose/wiki/Introduction-to-ROSE
+"Getting Started":https://github.com/arulbose/rose/wiki/Getting-Started
+"ROSE Threads":https://github.com/arulbose/rose/wiki/ROSE-threads
+"Mutex":https://github.com/arulbose/rose/wiki/Mutex
+"Counting Semaphore":https://github.com/arulbose/rose/wiki/Counting-Semaphore
+"Message Queues":https://github.com/arulbose/rose/wiki/Message-Queues
+"Wait Queues":https://github.com/arulbose/rose/wiki/Message-Queues
+"Event Groups":https://github.com/arulbose/rose/wiki/Event-Groups
+"Timers":https://github.com/arulbose/rose/wiki/Timers
