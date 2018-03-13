@@ -6,18 +6,21 @@ A thread waiting on a semaphore is suspended and queued in the semaphore object 
 
 **Semaphore structure**
 
-struct semaphore 
- {
-    int init_val;       /* Initial value of semaphore */
-    int curr_val;     /* Current value of semaphore */
-    TCB *task;      /* task waiting on the semaphore are queued */
-    struct semaphore *next;
-};
+`struct semaphore `
+ `{`
+    `int init_val;       /* Initial value of semaphore */`
+    `int curr_val;     /* Current value of semaphore */`
+    `TCB *task;      /* task waiting on the semaphore are queued */`
+    `struct semaphore *next;`
+`};`
 
 **Static allocation:**
+
+DEFINE_SEMAPHORE(s,v)
+
 where ’s’ is name of the semaphore object and 
        v is the initial value of the semaphore 
-DEFINE_SEMAPHORE(s,v)
+
 
 **Dynamic allocation of Semaphore**
 
