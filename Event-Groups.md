@@ -1,1 +1,1 @@
-### Event Groups
+Event flags is a tool for thread synchronization. Each event is represented by a single bit and 32 events are possible in an event group
