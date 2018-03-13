@@ -12,21 +12,25 @@ ROSE supports priority inheritance which is implemented within it mutex services
 
 **Mutex structure**
 
-struct mutex{
-	        int lock;
-		TCB *owner; /* task which currently owns the mutex lock */
-	        TCB *task; /* list of task waiting for the mutex lock */
-		struct mutex *next;
-	};
+`struct mutex{`
+	        `int lock;`
+		`TCB *owner; /* task which currently owns the mutex lock */`
+	        `TCB *task; /* list of task waiting for the mutex lock */`
+		`struct mutex *next;`
+	`};`
 
-**Static allocation of mutex where m is the name of the mutex object**
+**Static allocation of mutex**
 
 DEFINE_MUTEX(m)
 
+where m is the name of the mutex object
+
 **Dynamic allocation of Mutex**
+
 struct mutex * create_mutex(void);
 void delete_mutex(struct mutex *p);
 
 **Mutex operations**
+
 int mutex_unlock(struct mutex *p);
 int mutex_lock(struct mutex *p, int ticks); /* Ticks or Jiffies */
