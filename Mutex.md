@@ -9,3 +9,24 @@ ROSE is planned to support recursive acquiring of Mutex lock. In this case to re
 
 ROSE supports priority inheritance which is implemented within it mutex services where a low priority thread holding a mutex can temporarily inherit the higher priority of a thread waiting in the mutex queue(for the mutex
 ) to be released by the low priority thread. This feature eliminated priority inversion scenarios where a higher priority thread is not ready because a lower priority thread holds the resource that the higher priority thread needs to become ready.
+
+**Mutex structure**
+
+struct mutex{
+	        int lock;
+		TCB *owner; /* task which currently owns the mutex lock */
+	        TCB *task; /* list of task waiting for the mutex lock */
+		struct mutex *next;
+	};
+
+**Static allocation of mutex where m is the name of the mutex object**
+
+DEFINE_MUTEX(m)
+
+**Dynamic allocation of Mutex**
+struct mutex * create_mutex(void);
+void delete_mutex(struct mutex *p);
+
+**Mutex operations**
+int mutex_unlock(struct mutex *p);
+int mutex_lock(struct mutex *p, int ticks); /* Ticks or Jiffies */
