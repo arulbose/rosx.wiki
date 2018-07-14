@@ -1,6 +1,6 @@
 ROSE  supports semaphore_wait with timeout and semaphore_post operations for the counting semaphore of size 32-bit. The counting range is from 0 to 4,294,967,295. The semaphore wait operation decreases the the semaphore by one and the semaphore pend operation increases the semaphore by one.
 
-The semaphore can be either created statically or dynamically. ROSE does not place restriction to the number of semaphore used if creates statically. It do restricts the semaphore to be 32 in case the semaphore is created dynamically using ROSE bytepool. Semaphore can be used for mutual exclusion or for event notification.
+The semaphore can be either created statically or dynamically. ROSE does not place restriction to the number of semaphore used. Semaphore can be used for mutual exclusion or for event notification.
 
 A thread waiting on a semaphore is suspended and queued in the semaphore object till it acquires the semaphore or to the given timeout which ever is earlier. If multiple threads are suspended in the queue they are resumed in the same order as in FIFO
 
@@ -24,7 +24,7 @@ where ’s’ is name of the semaphore object and
 
 **Dynamic allocation of Semaphore**
 
-struct semaphore * create_semaphore(int val);
+int create_semaphore(struct semaphore *, int val);
 void delete_semaphore(struct semaphore *sem);
 
 **Semaphore operations**
