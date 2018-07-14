@@ -1,7 +1,7 @@
 Mutex or Mutual exclusion object in very much useful to exercise control over shared data. For example when multiple threads are working on a data structure without any access control it can lead to data corruption and unexpected behavior. Mutex can have a value of 0 or 1 which may be treated as a binary semaphore. Only one thread can own a mutex at a time and thus access the shared data structure. All other threads are forcefully made to wait  in a FIFO mutex queue till the current mutex owner gives up the ownership
 
 ROSE supports **mutex_lock** with timeout and **mutex_unlock** operations on mutex object.
-Mutex can be created either statically or dynamically. ROSE does not place any restriction to the number of **static mutex** used but the maximum number of dynamic creation of mutex at any point of time is 32.
+Mutex can be created either statically or dynamically. ROSE does not place any restriction to the number of mutex used
 
 ROSE is planned to support recursive acquiring of Mutex lock. In this case to release the mutex the number of calls to mutex_lock should be same as the number of calls to mutex_unlock.
 
@@ -27,7 +27,7 @@ where m is the name of the mutex object
 
 **Dynamic allocation of Mutex**
 
-struct mutex * create_mutex(void);
+int create_mutex(struct mutex *);
 void delete_mutex(struct mutex *p);
 
 **Mutex operations**
