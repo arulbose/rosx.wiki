@@ -7,6 +7,5 @@
 "Wait Queues":https://github.com/arulbose/rose/wiki/Message-Queues
 "Event Groups":https://github.com/arulbose/rose/wiki/Event-Groups
 "Timers":https://github.com/arulbose/rose/wiki/Timers
-"Memory Bytepool":https://github.com/arulbose/rose/wiki/Memory-Bytepool
 "Interrupt Management":https://github.com/arulbose/rose/wiki/Interrupt-Management
 "Device Management":https://github.com/arulbose/rose/wiki/Device-Management
