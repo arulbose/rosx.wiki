@@ -1,0 +1,1 @@
+Kernel bottom-half is implemented using tasklets
