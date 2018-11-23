@@ -8,4 +8,5 @@
 "Event Groups":https://github.com/arulbose/rose/wiki/Event-Groups
 "Timers":https://github.com/arulbose/rose/wiki/Timers
 "Interrupt Management":https://github.com/arulbose/rose/wiki/Interrupt-Management
+"Kernel bottom-half":https://github.com/arulbose/rosx/wiki/Kernel-bottom-half
 "Device Management":https://github.com/arulbose/rose/wiki/Device-Management
